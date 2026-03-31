@@ -1,0 +1,28 @@
+{
+  "name": "llmjs2",
+  "version": "1.1.0",
+  "description": "Abstract layer for LLM completion supporting multiple providers",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "keywords": [
+    "llm",
+    "ai",
+    "completion",
+    "llmjs2",
+    "ollama",
+    "openrouter",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
